@@ -319,6 +319,15 @@ wheels = [
 ]
 
 [[package]]
+name = "format-dedent"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/31/ab/7245d05848057aa9fe17d5b86e4c83f4385e69a21ac0d5b957bf74950832/format_dedent-0.2.0.tar.gz", hash = "sha256:127a860eda6332b38ddc24e0c8926019dd09c672f0c4a3a18851aae1d98b51b4", size = 118396, upload-time = "2026-08-07T11:17:37.868Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/cb/40/f1429c664fa18cac1730bf38d2c9672f7dca51216b798bdce7127683d21f/format_dedent-0.2.0-py3-none-any.whl", hash = "sha256:666e4f254f3ad52ddf41e5607a0c16fc1ab6656de6a4d93ba647ab8350e67b15", size = 13832, upload-time = "2026-08-07T11:17:36.771Z" },
+]
+
+[[package]]
 name = "idna"
 version = "3.20"
 source = { registry = "https://pypi.org/simple" }
@@ -525,6 +534,9 @@ docs-lint = [
     { name = "doc8", marker = "python_full_version >= '3.12'" },
     { name = "doc8-inline-markup", marker = "python_full_version >= '3.12'" },
 ]
+format-dedent = [
+    { name = "format-dedent" },
+]
 release = [
     { name = "check-wheel-contents" },
     { name = "towncrier" },
@@ -539,6 +551,7 @@ docs-lint = [
     { name = "doc8", marker = "python_full_version >= '3.12'", specifier = "==2.0.0" },
     { name = "doc8-inline-markup", marker = "python_full_version >= '3.12'", specifier = "==2026.11.18.3" },
 ]
+format-dedent = [{ name = "format-dedent", specifier = "==0.2.0" }]
 release = [
     { name = "check-wheel-contents", specifier = "==0.6.3" },
     { name = "towncrier", specifier = "==26.9.0" },

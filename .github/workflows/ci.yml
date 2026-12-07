@@ -22,6 +22,9 @@ jobs:
           components: rustfmt, clippy
       - uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - name: Check multiline string formatting
+        if: runner.os == 'Linux'
+        run: uvx --python 3.14 prek==0.5.12 run format-dedent --all-files
       - run: uv tool install ty==0.0.64
       - run: ty version
       - run: cargo test --locked

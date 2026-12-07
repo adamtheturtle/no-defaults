@@ -35,6 +35,7 @@ Issues = "https://github.com/adamtheturtle/no-defaults/issues"
 Changelog = "https://github.com/adamtheturtle/no-defaults/blob/main/CHANGELOG.md"
 
 [dependency-groups]
+format-dedent = ["format-dedent==0.2.0"]
 dev = [ "pyroma==5.0.1" ]
 release = [ "check-wheel-contents==0.6.3", "towncrier==26.9.0" ]
 

@@ -25,6 +25,9 @@ jobs:
       - name: Check multiline string formatting
         if: runner.os == 'Linux'
         run: uvx --python 3.14 prek==0.5.12 run format-dedent --all-files
+      - name: Check Python code with Fixit
+        if: runner.os == 'Linux'
+        run: uvx --python 3.14 prek==0.5.12 run fixit --all-files
       - run: uv tool install ty==0.0.64
       - run: ty version
       - run: cargo test --locked

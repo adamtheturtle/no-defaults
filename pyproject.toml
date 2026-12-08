@@ -63,3 +63,10 @@ type = [ { directory = "change", name = "Changes", showcontent = true } ]
 [tool.maturin]
 bindings = "bin"
 module-name = "no_defaults"
+
+[tool.fixit]
+disable = ["fixit.rules"]
+enable = [
+    "fixit.rules:NoNamedTuple",
+    "fixit.rules.extra:ExplicitFrozenDataclass",
+]

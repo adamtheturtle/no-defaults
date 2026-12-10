@@ -3,6 +3,7 @@ repo = "local"
 hooks = [
   {
     id = "format-dedent",
+    priority = 159,
     name = "Format multiline strings with dedent",
     entry = "uv run --locked --isolated --python 3.14 --only-group format-dedent format-dedent --add-dedent --write",
     language = "python",
@@ -19,6 +20,7 @@ repo = "local"
 hooks = [
   {
     id = "fixit",
+    priority = 510,
     name = "Check Python code with Fixit",
     entry = "uv run --project .github/fixit --locked --isolated fixit lint tests",
     language = "python",

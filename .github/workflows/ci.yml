@@ -133,7 +133,11 @@ jobs:
       - uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
         with:
           shared-key: msrv-${{ matrix.os }}
+      - name: Install cargo-msrv on Windows
+        if: runner.os == 'Windows'
+        run: cargo install --locked --version 0.19.3 cargo-msrv
       - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
+        if: runner.os != 'Windows'
         with:
           tool: cargo-msrv@0.19.3
       - name: Verify the declared minimum Rust version

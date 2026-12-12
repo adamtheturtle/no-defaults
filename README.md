@@ -131,7 +131,7 @@ The [reference](docs/reference.md#configuration) covers what counts as private, 
 ```yaml
 repos:
   - repo: https://github.com/adamtheturtle/no-defaults
-    rev: 2026.9.1  # pin to a release tag
+    rev: 2026.12.12  # pin to a release tag
     hooks:
       - id: no-defaults
 ```

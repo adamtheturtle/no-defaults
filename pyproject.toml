@@ -4,7 +4,7 @@ build-backend = "maturin"
 
 [project]
 name = "no-defaults"
-version = "2026.9.1"
+version = "2026.12.12"
 description = "A fast Python linter that forbids function and dataclass defaults."
 # Avoid Pyroma treating parameterized Markdown as reStructuredText.
 # https://github.com/regebro/pyroma/issues/135

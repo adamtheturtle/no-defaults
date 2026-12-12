@@ -1,6 +1,6 @@
 [package]
 name = "no-defaults"
-version = "2026.9.1"
+version = "2026.12.12"
 edition = "2021"
 rust-version = "1.92"
 description = "A fast Python linter that forbids function and dataclass defaults"

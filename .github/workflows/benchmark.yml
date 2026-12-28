@@ -28,4 +28,8 @@ jobs:
           path: benchmark/typeshed
           persist-credentials: false
       - name: Run real-project benchmark
-        run: bash scripts/benchmark-typeshed.sh benchmark/typeshed 10
+        # Keep packages preinstalled on the runner out of callback discovery.
+        run: |
+          unset PYTHONPATH
+          uv venv --python 3.13 .venv
+          VIRTUAL_ENV="$PWD/.venv" bash scripts/benchmark-typeshed.sh benchmark/typeshed 10

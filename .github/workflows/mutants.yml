@@ -23,7 +23,7 @@ jobs:
           rustup toolchain install 1.99.0 --profile minimal
           rustup override set 1.99.0
       - uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
-      - uses: taiki-e/install-action@796b71f44efba433c90f3fb578eeb2fc2e0c364c # v2.91.2
+      - uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
         with:
           # Update after the regex-filter fix is released:
           # https://github.com/sourcefrog/cargo-mutants/issues/632
